@@ -1,10 +1,10 @@
 ! sports.ru
 ! футбол новости - фильтр по тексту
 sports.ru##article:has-text(temp)
-sports.ru##article:has-text(temp)
-sports.ru##article:has-text(temp)
-sports.ru##article:has-text(temp)
-sports.ru##article:has-text(temp)
+sports.ru##article:has-text(Семшов)
+sports.ru##article:has-text(россиян)
+sports.ru##article:has-text(Моссаковск)
+sports.ru##article:has-text(Кривцов)
 sports.ru##article:has-text(файтинг)
 sports.ru##article:has-text(Пирс Морган)
 sports.ru##article:has-text(Агкацев)
